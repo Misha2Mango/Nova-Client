@@ -1,5 +1,6 @@
 package com.nova.client;
 
+import com.nova.client.module.Module;
 import com.nova.client.module.*;
 import net.fabricmc.fabric.api.client.keybinding.v1.KeyBindingHelper;
 import net.minecraft.client.option.KeyBinding;
@@ -10,9 +11,10 @@ import java.util.ArrayList;
 import java.util.List;
 
 public class ModuleManager {
-    public record Bound(Module module, KeyBinding key) {}
     private static final KeyBinding.Category CATEGORY =
             KeyBinding.Category.create(net.minecraft.util.Identifier.of("novaclient", "main"));
+
+    public record Bound(Module module, KeyBinding key) {}
     public final List<Bound> modules = new ArrayList<>();
 
     public void init() {
