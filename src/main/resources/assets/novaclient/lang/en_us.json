@@ -1,0 +1,11 @@
+{
+  "key.category.novaclient.main": "Nova Client",
+  "key.nova.fly": "Toggle Fly",
+  "key.nova.speed": "Toggle Speed",
+  "key.nova.sprint": "Toggle Sprint",
+  "key.nova.fullbright": "Toggle Fullbright",
+  "key.nova.nofall": "Toggle NoFall",
+  "key.nova.glow": "Toggle Glow",
+  "key.nova.boatfly": "Toggle Boat Fly",
+  "key.nova.boatnoclip": "Toggle Boat NoClip"
+}
